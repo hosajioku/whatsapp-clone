@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-whatsapp-green: #25D366;
+  --color-whatsapp-teal: #00A884;
+  --color-whatsapp-teal-dark: #005E54;
+  --color-whatsapp-light: #E7F8E8;
+  --color-whatsapp-bg: #EFEFEF;
+  --color-whatsapp-dark-bg: #111B21;
+  --color-whatsapp-dark-sidebar: #111B21;
+  --color-whatsapp-dark-chat: #0B141A;
+  --color-whatsapp-dark-input: #1F2C33;
+  --color-whatsapp-dark-border: #2A3942;
+  --color-whatsapp-dark-hover: #202C33;
+  --color-whatsapp-dark-mine: #0B615E;
+  --color-whatsapp-dark-other: #202C33;
+  --color-whatsapp-outgoing: #D9FDD3;
+  --color-whatsapp-incoming: #FFFFFF;
+  --color-tick-blue: #53BDEB;
+  --color-tick-gray: #8696A0;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.2);
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+}
